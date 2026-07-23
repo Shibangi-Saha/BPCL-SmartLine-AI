@@ -1,0 +1,6 @@
+Ticket ID,Booking ID,Complaint Type,Status,Raised On
+T001,BP1003,Delivery Delay,Open,22-Jul-2026
+T002,BP1008,Wrong Address,Resolved,21-Jul-2026
+T003,BP1013,Cylinder Not Delivered,Open,22-Jul-2026
+T004,BP1019,Delivery Delay,Open,22-Jul-2026
+T005,BP1027,Late Delivery,In Progress,23-Jul-2026

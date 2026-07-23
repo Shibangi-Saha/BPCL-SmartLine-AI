@@ -1,0 +1,31 @@
+Booking ID,Customer ID,Booking Date,Delivery Status,Delivery Window,Delay Reason,Expected Delivery Date
+BP1001,C001,19-Jul-2026,Delivered,Delivered,None,24-Jul-2026
+BP1002,C002,20-Jul-2026,Out for Delivery,2 PM - 5 PM,None,25-Jul-2026
+BP1003,C003,21-Jul-2026,Delayed,Revised Tomorrow,Heavy Demand,26-Jul-2026
+BP1004,C004,22-Jul-2026,Booked,Pending Allocation,None,23-Jul-2026
+BP1005,C005,18-Jul-2026,Delivered,Delivered,None,24-Jul-2026
+BP1006,C006,19-Jul-2026,In Transit,10 AM - 1 PM,None,25-Jul-2026
+BP1007,C007,20-Jul-2026,Delivered,Delivered,None,26-Jul-2026
+BP1008,C008,21-Jul-2026,Delayed,Revised Tomorrow,Heavy Demand,23-Jul-2026
+BP1009,C009,22-Jul-2026,Out for Delivery,2 PM - 5 PM,None,24-Jul-2026
+BP1010,C010,18-Jul-2026,Booked,Pending Allocation,None,25-Jul-2026
+BP1011,C011,19-Jul-2026,Delivered,Delivered,None,26-Jul-2026
+BP1012,C012,20-Jul-2026,In Transit,10 AM - 1 PM,None,23-Jul-2026
+BP1013,C013,21-Jul-2026,Delayed,Revised Tomorrow,Heavy Demand,24-Jul-2026
+BP1014,C014,22-Jul-2026,Delivered,Delivered,None,25-Jul-2026
+BP1015,C015,18-Jul-2026,Booked,Pending Allocation,None,26-Jul-2026
+BP1016,C016,19-Jul-2026,Delivered,Delivered,None,23-Jul-2026
+BP1017,C017,20-Jul-2026,Out for Delivery,2 PM - 5 PM,None,24-Jul-2026
+BP1018,C018,21-Jul-2026,Delivered,Delivered,None,25-Jul-2026
+BP1019,C019,22-Jul-2026,Delayed,Revised Tomorrow,Heavy Demand,26-Jul-2026
+BP1020,C020,18-Jul-2026,Booked,Pending Allocation,None,23-Jul-2026
+BP1021,C021,19-Jul-2026,Delivered,Delivered,None,24-Jul-2026
+BP1022,C022,20-Jul-2026,Out for Delivery,2 PM - 5 PM,None,25-Jul-2026
+BP1023,C023,21-Jul-2026,Delivered,Delivered,None,26-Jul-2026
+BP1024,C024,22-Jul-2026,Booked,Pending Allocation,None,23-Jul-2026
+BP1025,C025,18-Jul-2026,In Transit,10 AM - 1 PM,None,24-Jul-2026
+BP1026,C026,19-Jul-2026,Delivered,Delivered,None,25-Jul-2026
+BP1027,C027,20-Jul-2026,Delayed,Revised Tomorrow,Heavy Demand,26-Jul-2026
+BP1028,C028,21-Jul-2026,Delivered,Delivered,None,23-Jul-2026
+BP1029,C029,22-Jul-2026,Booked,Pending Allocation,None,24-Jul-2026
+BP1030,C030,18-Jul-2026,Delivered,Delivered,None,25-Jul-2026

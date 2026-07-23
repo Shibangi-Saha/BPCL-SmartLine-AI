@@ -1,0 +1,41 @@
+Question,Answer
+How do I book an LPG cylinder?,You can book an LPG refill through the SmartLine app or by calling the IVRS booking number.
+How do I track my LPG booking?,Type your Booking ID in the chatbot to view the latest delivery status.
+What is my booking status?,The chatbot can provide your current booking status and expected delivery date.
+When will my cylinder be delivered?,The chatbot will display your expected delivery date and delivery window.
+Why is my cylinder delivery delayed?,"Delivery may be delayed due to high demand, weather conditions, or distributor constraints."
+Can I receive delivery updates?,"Yes. The chatbot sends booking confirmations, delivery updates, and delay notifications."
+Will I receive a booking confirmation?,Yes. A booking confirmation notification is sent immediately after booking.
+How can I check the latest LPG price?,Ask 'What is the current LPG price?' and the chatbot will show the latest price.
+Has the LPG price changed?,The chatbot compares the latest price with previous revisions and informs you.
+Can I raise a complaint?,"Yes. Simply describe your issue to the chatbot, and it will generate a complaint ticket."
+How do I check my complaint status?,Enter your Ticket ID or ask the chatbot to check your complaint status.
+How long does complaint resolution take?,Most complaints are resolved within 24–72 hours depending on the issue.
+What if I entered the wrong delivery address?,Raise a complaint or contact your distributor to request an address update.
+Can I cancel my booking?,Cancellation depends on the booking status. Contact your distributor if required.
+Can I change my delivery date?,Delivery schedules depend on distributor availability.
+How do I find my Booking ID?,Your Booking ID is included in your booking confirmation notification.
+What is a Delivery Window?,It is the estimated time slot during which your cylinder is expected to arrive.
+What if I miss my delivery?,Please contact your distributor to reschedule the delivery.
+Can I talk to a customer support agent?,"Yes. If needed, the chatbot can direct you to customer support."
+How do I update my mobile number?,Visit your LPG distributor or use the official customer service portal.
+How do I update my address?,Contact your distributor with valid address proof.
+How do I link my Aadhaar?,Visit your distributor or follow the official BPCL process.
+Can I book multiple cylinders?,Bookings are subject to applicable LPG regulations.
+What documents are required for a new LPG connection?,"Identity proof, address proof, and photographs are generally required."
+Can I transfer my LPG connection?,"Yes, subject to verification by the distributor."
+How can I locate my LPG distributor?,Use the distributor locator available on the official BPCL website or app.
+What should I do if I smell gas leakage?,"Do not operate electrical switches. Close the regulator, ventilate the area, and contact emergency support immediately."
+What should I do if I receive a damaged cylinder?,Do not use it. Raise a complaint immediately and request a replacement.
+Can I view my previous bookings?,Yes. The chatbot can show your recent booking history.
+Can I receive price alerts?,Yes. The chatbot automatically notifies you whenever LPG prices change.
+Will the chatbot notify me about delivery delays?,Yes. Delay alerts are sent automatically when delivery schedules change.
+Can I use the chatbot in simple English?,Yes. The chatbot is designed to understand natural language.
+Can the chatbot understand Hindi?,This prototype supports English. Hindi support can be added in future versions.
+Is my personal information secure?,Yes. Customer information is securely stored and used only for service purposes.
+How can I reconnect with the chatbot later?,Simply open the SmartLine app and continue your conversation.
+Can I rate the service?,"Yes. After delivery, you may be asked to provide feedback."
+What payment methods are accepted?,Payment options depend on the distributor and selected booking method.
+How do I know if my complaint is resolved?,The chatbot will notify you when the complaint status changes to Resolved.
+Can I reopen a closed complaint?,"Yes, if the issue persists, you can raise a follow-up complaint."
+What services does the SmartLine chatbot provide?,"Booking updates, delivery tracking, delay alerts, LPG price updates, complaint registration, complaint tracking, and FAQs."

@@ -1,0 +1,11 @@
+Notification ID,Customer ID,Notification Type,Message,Date,Status
+N001,C001,Booking Confirmation,Your LPG booking BP1001 has been confirmed.,20-Jul-2026,Sent
+N002,C002,Delivery Update,Your cylinder is out for delivery.,23-Jul-2026,Sent
+N003,C003,Delay Alert,Delivery delayed due to high demand.,23-Jul-2026,Sent
+N004,C005,Booking Confirmation,Booking BP1005 confirmed.,21-Jul-2026,Sent
+N005,C008,Delay Alert,Delivery rescheduled to tomorrow.,23-Jul-2026,Sent
+N006,C010,Price Update,LPG price updated to ₹930.,20-Jul-2026,Sent
+N007,C013,Delay Alert,Delivery delayed by one day.,23-Jul-2026,Sent
+N008,C020,Booking Confirmation,Booking BP1020 confirmed.,22-Jul-2026,Sent
+N009,C023,Delivery Update,Cylinder delivered successfully.,21-Jul-2026,Sent
+N010,C030,Price Update,LPG price updated to ₹930.,20-Jul-2026,Sent

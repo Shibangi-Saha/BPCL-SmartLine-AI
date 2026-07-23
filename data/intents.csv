@@ -1,0 +1,61 @@
+User Input,Intent
+Where is my cylinder?,track_booking
+Track my booking,track_booking
+Track booking BP1003,track_booking
+Booking status,track_booking
+Check booking status,track_booking
+Has my cylinder been dispatched?,track_booking
+Delivery update,track_booking
+Where is my LPG?,track_booking
+Expected delivery date,delivery_status
+When will my cylinder arrive?,delivery_status
+Delivery window,delivery_status
+What is my delivery time?,delivery_status
+Has my delivery been delayed?,delay_alert
+Why is my cylinder delayed?,delay_alert
+Delay notification,delay_alert
+Current LPG price,price_check
+Gas cylinder price,price_check
+Has the LPG price changed?,price_check
+Latest LPG price,price_check
+Book confirmation,booking_confirmation
+Show booking confirmation,booking_confirmation
+Did my booking go through?,booking_confirmation
+Raise a complaint,raise_complaint
+Register complaint,raise_complaint
+I want to complain,raise_complaint
+My cylinder is damaged,raise_complaint
+Gas leakage,raise_complaint
+Cylinder not delivered,raise_complaint
+Complaint status,complaint_status
+Track my complaint,complaint_status
+Check ticket status,complaint_status
+Show complaint updates,complaint_status
+Show my notifications,view_notifications
+Any new notifications?,view_notifications
+Booking updates,view_notifications
+Price alerts,view_notifications
+Delivery alerts,view_notifications
+Show booking history,booking_history
+Previous bookings,booking_history
+My recent bookings,booking_history
+How do I book a cylinder?,faq
+How to get a new connection?,faq
+What documents are required?,faq
+How do I change my address?,faq
+How do I update my mobile number?,faq
+Where is my distributor?,faq
+How can I cancel my booking?,faq
+Can I transfer my LPG connection?,faq
+Thank you,greeting
+Hi,greeting
+Hello,greeting
+Good morning,greeting
+Bye,goodbye
+Goodbye,goodbye
+Exit,goodbye
+Who are you?,about_bot
+What can you do?,about_bot
+Help,help
+Show available services,help
+I need assistance,help
