@@ -118,9 +118,7 @@ if booking_id:
 # -----------------------------
 col1, col2 = st.columns([1,5])
 
-with col2:
-    st.title("🤖 BPCL SmartLine AI Assistant")
-    st.caption("AI Powered LPG Customer Support")
+
 with col2:
     st.title("🤖 BPCL SmartLine AI Assistant")
     st.caption("AI Powered LPG Customer Support")
