@@ -196,18 +196,6 @@ if customer is not None:
 
 # ===========================================
 
-with col1:
-    st.write("✅ Booking Confirmation")
-    st.write("✅ Delivery Tracking")
-    st.write("✅ Delay Notifications")
-
-with col2:
-    st.write("✅ LPG Price Updates")
-    st.write("✅ Complaint Registration")
-    st.write("✅ General BPCL Queries")
-
-st.divider()
-
 # -----------------------------
 # Chat History
 # -----------------------------
