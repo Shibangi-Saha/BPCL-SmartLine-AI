@@ -149,17 +149,6 @@ with st.expander("🧪 Demo Customer Details (Click to Test)"):
 """)
 
 
-st.info("""
-👋 Welcome to BPCL SmartLine AI Assistant
-
-I can help you with:
-
-• LPG booking status
-• Delivery tracking
-• Delay reasons
-• LPG price updates
-• Complaint status
-""")
 
 st.info(
 """
