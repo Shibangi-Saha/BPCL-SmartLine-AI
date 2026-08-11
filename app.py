@@ -92,7 +92,7 @@ if customer_id:
     else:
         st.sidebar.error("Customer ID not found.") 
 
-       # -----------------------------
+# -----------------------------
 # Find Booking
 # -----------------------------
 if booking_id:
@@ -121,6 +121,47 @@ col1, col2 = st.columns([1,5])
 with col2:
     st.title("🤖 BPCL SmartLine AI Assistant")
     st.caption("AI Powered LPG Customer Support")
+    with col2:
+    st.title("🤖 BPCL SmartLine AI Assistant")
+    st.caption("AI Powered LPG Customer Support")
+
+
+# ==========================================
+# Demo Credentials
+# ==========================================
+
+with st.expander("🧪 Demo Customer Details (Click to Test)"):
+
+    st.markdown("""
+### Test Customers
+
+| Customer | Customer ID | Booking ID |
+|----------|-------------|------------|
+| Aarav Sharma | C001 | BP1001 |
+| Priya Singh | C002 | BP1002 |
+| Rahul Verma | C003 | BP1003 |
+
+### Sample Questions
+
+- What is my booking status?
+- Track my LPG delivery.
+- Why is my cylinder delayed?
+- What is today's LPG price?
+- What is my complaint status?
+""")
+
+
+st.info("""
+👋 Welcome to BPCL SmartLine AI Assistant
+
+I can help you with:
+
+• LPG booking status
+• Delivery tracking
+• Delay reasons
+• LPG price updates
+• Complaint status
+""")
 
 st.info(
 """
