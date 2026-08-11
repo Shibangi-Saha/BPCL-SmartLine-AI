@@ -61,7 +61,7 @@ logo = Image.open("images/bpcl_logo.png")
 
 st.image(
     logo,
-    width=150
+    width=180
 )
 
 # -----------------------------
